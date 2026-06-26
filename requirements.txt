@@ -1,0 +1,15 @@
+# Contact Management System - Requirements
+# Python 3.6+
+#
+# This project uses only Python standard library.
+# No external dependencies required.
+#
+# Standard library modules used:
+# - json: Data persistence
+# - re: Regular expressions for validation
+# - csv: Export functionality
+# - datetime: Timestamp tracking
+# - os: File operations
+
+# If using a requirements file for documentation purposes:
+# (No external packages needed)
